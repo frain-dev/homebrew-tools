@@ -5,21 +5,21 @@
 class Convoy < Formula
   desc "A fast & secure open source webhooks service"
   homepage "https://getconvoy.io/"
-  version "26.11.1"
+  version "26.11.2"
   license "MPL-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/frain-dev/convoy/releases/download/v26.11.1/convoy_26.11.1_darwin_amd64.tar.gz"
-      sha256 "4a49283614661291adfc93c0734793a4c30061fddd36972fcbf2b1e582f61b1c"
+      url "https://github.com/frain-dev/convoy/releases/download/v26.11.2/convoy_26.11.2_darwin_amd64.tar.gz"
+      sha256 "ac7442648be17e7cd228829856a70744728466bb275b94d2a7df868aa26eddf7"
 
       define_method(:install) do
         bin.install "convoy"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/frain-dev/convoy/releases/download/v26.11.1/convoy_26.11.1_darwin_arm64.tar.gz"
-      sha256 "9a6429769869469f6e950e59c6990109f4ce720a916d84489e47bd2c8a7613d5"
+      url "https://github.com/frain-dev/convoy/releases/download/v26.11.2/convoy_26.11.2_darwin_arm64.tar.gz"
+      sha256 "d551a7f496135726ad0babbf72af2ee6832063691b9ee38757bf58199688eac1"
 
       define_method(:install) do
         bin.install "convoy"
@@ -29,15 +29,15 @@ class Convoy < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/frain-dev/convoy/releases/download/v26.11.1/convoy_26.11.1_linux_amd64.tar.gz"
-      sha256 "b3f4056f40cc37b92b8774b123b9d0c674df4b0b69841f166f57513aa15279ff"
+      url "https://github.com/frain-dev/convoy/releases/download/v26.11.2/convoy_26.11.2_linux_amd64.tar.gz"
+      sha256 "ef61169902558843945c512c4ae8f528e62aca6e4919e91a50acbe7ebd7af993"
       define_method(:install) do
         bin.install "convoy"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/frain-dev/convoy/releases/download/v26.11.1/convoy_26.11.1_linux_arm64.tar.gz"
-      sha256 "db9e6f62e0868c22a5f831938e2333f3c9856e7aeea0a84470f7c248aeb81282"
+      url "https://github.com/frain-dev/convoy/releases/download/v26.11.2/convoy_26.11.2_linux_arm64.tar.gz"
+      sha256 "8174dec6572b1194f9f63011c2914ba78a4a3a5c146b56a109872b292139b19c"
       define_method(:install) do
         bin.install "convoy"
       end
